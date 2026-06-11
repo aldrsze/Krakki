@@ -12,7 +12,7 @@ ai_chat = None
 logic_ref = None
 
 # temp key, for testing only
-GROQ_API_KEY = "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"
+GROQ_API_KEY = "YOUR_GROQ_API_KEY_HERE"
 
 # view ai chat
 def viewai_chat(root, content_box, logic):
